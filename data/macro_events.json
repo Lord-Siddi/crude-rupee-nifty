@@ -1,0 +1,11 @@
+[
+  {"date": "2016-11-08", "label": "Demonetization", "type": "Domestic"},
+  {"date": "2018-10-04", "label": "2018 Oil Spike ($86) & INR 74", "type": "Crude/FX"},
+  {"date": "2020-03-23", "label": "COVID-19 Crash", "type": "Shock"},
+  {"date": "2020-04-20", "label": "WTI Negative / Brent Collapse", "type": "Crude"},
+  {"date": "2022-02-24", "label": "Russia-Ukraine War (Brent $120+)", "type": "Geopolitical"},
+  {"date": "2022-10-19", "label": "USD/INR Crosses 83", "type": "FX"},
+  {"date": "2023-04-02", "label": "OPEC+ Surprise Cut", "type": "Crude"},
+  {"date": "2024-06-04", "label": "India Election Volatility", "type": "Domestic"},
+  {"date": "2025-04-02", "label": "Global Tariff Shock", "type": "Macro"}
+]

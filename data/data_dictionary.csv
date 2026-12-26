@@ -1,0 +1,8 @@
+field,source,unit,derivation_and_notes
+date,NSE Trading Calendar (^NSEI),YYYY-MM-DD,Inner-joined on NSE trading days; US/UK holidays forward-filled (max 2 days)
+brent_usd,Yahoo Finance (BZ=F),USD/barrel,Raw closing price of Brent Crude front-month futures
+usd_inr,Yahoo Finance (INR=X),INR per 1 USD,Spot exchange rate; rising value = weaker Indian Rupee
+brent_inr,Derived,INR/barrel,brent_usd * usd_inr
+nifty_50,Yahoo Finance (^NSEI),Index Points (PRI),Price Return Index (excludes dividends for clean short-horizon return correlations)
+nifty_500,Yahoo Finance (^CRSLDX),Index Points (PRI),Price Return Index matching Nifty 50 for apples-to-apples large-cap vs. broad-market comparison
+ret_d_<series>,Derived,Log return,ln(P_t / P_{t-1}) at daily trading-day frequency

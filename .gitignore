@@ -1,0 +1,20 @@
+@"
+# Environment & secrets
+.env
+frontend/.env
+*.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Path .gitignore

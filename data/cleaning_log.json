@@ -1,0 +1,219 @@
+{
+  "run_timestamp": "2026-12-23 14:40:54 IST",
+  "start_date_requested": "2016-04-01",
+  "tickers": {
+    "brent_usd": "BZ=F",
+    "usd_inr": "INR=X",
+    "nifty_50": "^NSEI",
+    "nifty_500": "^CRSLDX"
+  },
+  "missing_before_ffill": {
+    "brent_usd": 78,
+    "usd_inr": 7,
+    "nifty_500": 7
+  },
+  "ffilled_rows": {
+    "brent_usd": 78,
+    "usd_inr": 7,
+    "nifty_500": 7
+  },
+  "dropped_after_ffill": 0,
+  "outliers_gt_5sigma": {
+    "brent_usd": [
+      {
+        "date": "2019-09-16",
+        "log_return": 0.13639
+      },
+      {
+        "date": "2020-03-09",
+        "log_return": -0.27575
+      },
+      {
+        "date": "2020-03-18",
+        "log_return": -0.14388
+      },
+      {
+        "date": "2020-03-19",
+        "log_return": 0.13479
+      },
+      {
+        "date": "2020-04-03",
+        "log_return": 0.32117
+      },
+      {
+        "date": "2020-04-15",
+        "log_return": -0.13651
+      },
+      {
+        "date": "2020-04-21",
+        "log_return": -0.27976
+      },
+      {
+        "date": "2022-03-09",
+        "log_return": -0.14108
+      },
+      {
+        "date": "2026-04-08",
+        "log_return": -0.14258
+      }
+    ],
+    "usd_inr": [
+      {
+        "date": "2018-09-21",
+        "log_return": -0.01933
+      },
+      {
+        "date": "2019-08-06",
+        "log_return": 0.0264
+      },
+      {
+        "date": "2020-04-03",
+        "log_return": 0.02381
+      },
+      {
+        "date": "2023-11-02",
+        "log_return": 0.02276
+      },
+      {
+        "date": "2023-11-03",
+        "log_return": -0.02312
+      },
+      {
+        "date": "2026-04-13",
+        "log_return": 0.02181
+      },
+      {
+        "date": "2026-08-26",
+        "log_return": -0.02301
+      },
+      {
+        "date": "2026-08-27",
+        "log_return": 0.01994
+      }
+    ],
+    "brent_inr": [
+      {
+        "date": "2020-03-09",
+        "log_return": -0.27385
+      },
+      {
+        "date": "2020-03-16",
+        "log_return": -0.13779
+      },
+      {
+        "date": "2020-03-18",
+        "log_return": -0.1592
+      },
+      {
+        "date": "2020-03-19",
+        "log_return": 0.1478
+      },
+      {
+        "date": "2020-04-03",
+        "log_return": 0.34498
+      },
+      {
+        "date": "2020-04-15",
+        "log_return": -0.1396
+      },
+      {
+        "date": "2020-04-21",
+        "log_return": -0.27131
+      },
+      {
+        "date": "2022-03-09",
+        "log_return": -0.14324
+      },
+      {
+        "date": "2026-04-08",
+        "log_return": -0.14211
+      }
+    ],
+    "nifty_50": [
+      {
+        "date": "2019-09-20",
+        "log_return": 0.05182
+      },
+      {
+        "date": "2020-03-12",
+        "log_return": -0.08667
+      },
+      {
+        "date": "2020-03-16",
+        "log_return": -0.07917
+      },
+      {
+        "date": "2020-03-18",
+        "log_return": -0.05717
+      },
+      {
+        "date": "2020-03-20",
+        "log_return": 0.05669
+      },
+      {
+        "date": "2020-03-23",
+        "log_return": -0.13904
+      },
+      {
+        "date": "2020-03-25",
+        "log_return": 0.06415
+      },
+      {
+        "date": "2020-04-07",
+        "log_return": 0.084
+      },
+      {
+        "date": "2020-05-04",
+        "log_return": -0.05916
+      },
+      {
+        "date": "2024-06-04",
+        "log_return": -0.06112
+      }
+    ],
+    "nifty_500": [
+      {
+        "date": "2019-09-20",
+        "log_return": 0.05158
+      },
+      {
+        "date": "2020-03-12",
+        "log_return": -0.08683
+      },
+      {
+        "date": "2020-03-16",
+        "log_return": -0.07253
+      },
+      {
+        "date": "2020-03-18",
+        "log_return": -0.05645
+      },
+      {
+        "date": "2020-03-23",
+        "log_return": -0.13706
+      },
+      {
+        "date": "2020-03-25",
+        "log_return": 0.0548
+      },
+      {
+        "date": "2020-04-07",
+        "log_return": 0.07409
+      },
+      {
+        "date": "2020-05-04",
+        "log_return": -0.05331
+      },
+      {
+        "date": "2022-02-24",
+        "log_return": -0.05172
+      },
+      {
+        "date": "2024-06-04",
+        "log_return": -0.07
+      }
+    ]
+  },
+  "final_rows": 2643,
+  "date_range": "2016-04-01 to 2026-12-23"
+}
